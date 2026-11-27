@@ -1,12 +1,20 @@
 {
-  "name": "resume-matcher-desktop-root",
+  "name": "resume-matcher-pro",
   "version": "1.0.0",
-  "description": "Enhanced Desktop ATS Resume Matcher & Optimizer",
+  "type": "module",
+  "description": "Enhanced ATS Resume Matcher & Optimizer",
   "scripts": {
+    "build": "cd client && npm install && npm run build",
     "start": "node server/index.js",
     "dev:server": "cd server && npm run dev",
-    "dev:client": "cd client && npm run dev",
-    "build:client": "cd client && npm run build"
+    "dev:client": "cd client && npm run dev"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mammoth": "^1.13.0",
+    "multer": "^2.5.0",
+    "pdf-parse": "^2.4.5"
   },
   "author": "",
   "license": "MIT"
