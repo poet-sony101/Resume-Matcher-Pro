@@ -1,0 +1,13 @@
+{
+  "name": "resume-matcher-desktop-root",
+  "version": "1.0.0",
+  "description": "Enhanced Desktop ATS Resume Matcher & Optimizer",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build"
+  },
+  "author": "",
+  "license": "MIT"
+}
