@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Enhanced ATS Resume Matcher & Optimizer",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
     "build": "cd client && npm install && npm run build",
     "start": "node server/index.js",
